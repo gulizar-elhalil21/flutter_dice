@@ -1,16 +1,39 @@
-# dicee_flutter
+# 🎲 Dicee Flutter App
 
-A new Flutter project.
+A modern Flutter application that simulates rolling two dice with random outcomes.  
+Each tap generates new dice values between 1 and 6 using Dart’s random number generator.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📌 Overview
 
-A few resources to get you started if this is your first Flutter project:
+Dicee is a beginner-friendly Flutter project designed to demonstrate:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Stateful widgets
+- UI updates using `setState()`
+- Random number generation in Dart
+- Asset image handling in Flutter
+- Interactive user input with buttons
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The application displays two dice images side by side.  
+When the user taps either dice, both dice are rolled and updated instantly.
+
+---
+
+## ✨ Features
+
+- 🎲 Dual interactive dice
+- 🔄 Random dice roll generation
+- ⚡ Real-time UI updates
+- 📱 Responsive Flutter UI
+- 🧩 Clean and simple architecture
+
+---
+
+## 🛠 Built With
+
+- Flutter
+- Dart
+- Material Design
+- <img width="318" height="719" alt="image" src="https://github.com/user-attachments/assets/0ca834c3-0fce-4fc6-b324-0a7095f6422d" />
+
